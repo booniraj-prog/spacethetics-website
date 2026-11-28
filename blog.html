@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blog — SpaceTheTics</title>
+<link rel="icon" href="images/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,300;0,400;0,700;0,900;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css?v=2">
+</head>
+<body data-page="blogs">
+<header id="site-header"></header>
+<main>
+  <section class="banner post-banner">
+    <div class="container"><h1 id="p-title"></h1>
+      <div class="post-meta"><span class="a">Admin</span><span class="c">Comments(0)</span><span class="d" id="p-date"></span></div>
+    </div>
+  </section>
+  <section style="padding-top:0">
+    <article class="post" id="p-body"></article>
+    <div class="post">
+      <h2 style="font-size:22px;font-weight:600;margin-top:20px">Leave a Reply</h2>
+      <form class="reply js-form" novalidate>
+        <label for="r-msg">MESSAGE</label><textarea id="r-msg" name="message" rows="2" placeholder="Write your message here..." required></textarea>
+        <label for="r-name">FULL NAME</label><input id="r-name" name="name" placeholder="Full Name" required>
+        <label for="r-email">EMAIL</label><input id="r-email" name="email" type="email" placeholder="info@example.com">
+        <label for="r-phone">PHONE NUMBER</label><input id="r-phone" name="phone" type="tel" placeholder="+91 98765 43210">
+        <button class="btn btn-red" type="submit">Send Message ➞</button>
+        <div class="form-ok">Thanks — your comment has been sent to our team.</div>
+      </form>
+      <div class="post-nav"><a href="blogs.html">← All articles</a><a href="contact.html">Talk to our team →</a></div>
+    </div>
+  </section>
+</main>
+<footer id="site-footer"></footer>
+<script>
+const POSTS = {
+  "carpet-tiles-office": {
+    title: "Carpet Tiles — The Unsung Hero Of Corporate Office Design",
+    img: "images/b-carpet.jpg",
+    html: `
+<p>Ask most people to picture a well-designed corporate office and they will picture polished floors, open-plan workspaces and carefully chosen furniture. Rarely does the floor covering come first in that mental image. Yet the flooring decision is one of the most consequential design choices in a commercial interior — affecting acoustics, wellbeing, maintenance cost and aesthetic longevity more than almost any other element.</p>
+<h3>Acoustic Performance — The Hidden Priority</h3>
+<p>Open-plan offices generate significant noise. Keyboard tapping, telephone conversations, footfall, background chatter — these sounds accumulate and create the kind of ambient noise that reduces focus, increases stress and diminishes productivity. Carpet tiles absorb sound — both airborne noise and impact sound — in a way that hard floor surfaces fundamentally cannot. For any workplace taking staff wellbeing seriously, this is reason enough to specify carpet.</p>
+<h3>Design Flexibility</h3>
+<p>Because carpet tiles are modular, they can be laid in ashlar, brick, quarter-turn or monolithic patterns, and mixed across colourways. That makes it easy to zone a floor — calmer tones for focus areas, bolder accents for collaboration zones, and subtle wayfinding paths along corridors — all within a single product family.</p>
+<h3>Maintenance and Lifecycle Cost</h3>
+<p>A stained or worn tile can be lifted and replaced in minutes, without disrupting the rest of the floor. Over a ten-year lifecycle, that single advantage can save significantly on replacement cost and downtime compared with broadloom carpet.</p>
+<h3>Choosing the Right Fibre</h3>
+<p><b>Nylon (PA6 / PA6.6):</b> The benchmark for high-traffic commercial environments. Excellent resilience, crush-recovery and long-term appearance retention — the right choice for corridors, reception areas and busy open-plan floors.</p>
+<p><b>Polypropylene (PP):</b> A cost-effective alternative for lower-traffic areas or where budget is a primary consideration. Performs well in meeting rooms, secondary corridors and storage areas. Less suitable for very high traffic.</p>
+<p><b>Solution-Dyed:</b> The colour is integrated throughout the fibre rather than applied to the surface — resulting in exceptional colourfastness and stain resistance. Recommended for environments with regular chemical cleaning or significant UV exposure.</p>`
+  },
+  "wall-panels-2025": {
+    title: "Wall Panels In 2025 — Fluted, 3D Or Natural? The Complete Buyer's Guide",
+    img: "images/p-wallpanels.jpg",
+    html: `
+<p>Wall panels have moved from a niche design detail to one of the most requested finishes in Indian homes, offices and hotels. They add depth, texture and warmth to a plain wall — and, with the right material, solve practical problems like acoustics and moisture at the same time.</p>
+<h3>Fluted Panels</h3>
+<p>Vertical grooves create rhythm and visual height. Fluted panels work beautifully behind beds, TV units and reception desks, and pair well with concealed LED strips for a soft wash of light.</p>
+<h3>3D Geometric Panels</h3>
+<p>Raised patterns cast shadows that change through the day. Best used as a single statement wall in lobbies, lounges or retail feature zones, where they become a focal point without additional decoration.</p>
+<h3>Natural-Look Finishes</h3>
+<p>Wood-grain and stone-look panels bring natural texture at a fraction of the weight and cost of real material. They suit residential living areas and boutique hospitality spaces that need warmth without heavy maintenance.</p>
+<h3>Choosing the Material</h3>
+<p><b>WPC:</b> Moisture-resistant and dimensionally stable — ideal for humid areas and bathrooms.</p>
+<p><b>MDF:</b> Smooth, paint-ready and economical for dry interior walls.</p>
+<p><b>PVC:</b> Lightweight, waterproof and easy to clean — a practical choice for high-use commercial spaces.</p>
+<p>Not sure which suits your space? Our team can bring samples to your site and recommend the right profile, finish and installation method.</p>`
+  },
+  "vinyl-flooring-commercial": {
+    title: "Why Vinyl Flooring Is The Smart Specification For Modern Commercial Spaces",
+    img: "images/p-vinyl.jpg",
+    html: `
+<p>Commercial floors take a beating: heavy footfall, rolling chairs, spills, frequent cleaning and tight installation windows. Modern luxury vinyl has become the go-to specification because it handles all of these while still looking like premium wood or stone.</p>
+<h3>Waterproof and Stable</h3>
+<p>Unlike laminate or real wood, vinyl is fully waterproof. It can be used confidently in pantries, washrooms, clinics and F&amp;B areas without fear of swelling or warping.</p>
+<h3>LVT, SPC or WPC?</h3>
+<p><b>LVT:</b> Flexible glue-down planks and tiles — great for large commercial floors and rolling loads.</p>
+<p><b>SPC:</b> A rigid stone-plastic core with click installation. Very stable and quick to fit over existing hard floors.</p>
+<p><b>WPC:</b> A thicker, softer core that feels warmer and quieter underfoot — popular in offices and retail.</p>
+<h3>Wear Layer Matters</h3>
+<p>For heavy commercial use, look for a wear layer of 0.55mm to 0.7mm. It is the single biggest factor in how the floor will look after five years of traffic.</p>
+<h3>Low Maintenance</h3>
+<p>No waxing, no polishing and no specialist treatment — a simple damp mop keeps vinyl looking new, which keeps facility costs predictable.</p>`
+  },
+  "hotel-fr-interiors": {
+    title: "FR-Certified Interiors: What Every Hotel Project Should Specify",
+    img: "images/i-hospitality.jpg",
+    html: `
+<p>In hospitality, fire safety compliance is not optional — and it touches almost every soft and hard finish in a guest room, corridor and banquet hall. Specifying FR (fire retardant) products from the start avoids costly substitutions late in the project.</p>
+<h3>Fabrics and Drapery</h3>
+<p>Curtains, blackout linings, upholstery and headboards should all carry FR certification. Inherently FR fabrics keep their performance through repeated washing, unlike some treated fabrics.</p>
+<h3>Wallcoverings</h3>
+<p>Fire-rated vinyl and fabric-backed wallpapers deliver the same design range as residential collections while meeting commercial compliance.</p>
+<h3>Carpet Tiles</h3>
+<p>FR grades are available across most commercial carpet tile ranges — essential for corridors, lift lobbies and pre-function areas.</p>
+<p>SpaceTheTics supplies FR-certified fabrics, wallcoverings and flooring with documentation ready for your fire consultant and brand standards team.</p>`
+  }
+};
+const key = new URLSearchParams(location.search).get("post") || "carpet-tiles-office";
+const p = POSTS[key] || POSTS["carpet-tiles-office"];
+document.title = p.title + " — SpaceTheTics";
+document.getElementById("p-title").textContent = p.title;
+document.getElementById("p-date").textContent = "April 7, 2026";
+document.getElementById("p-body").innerHTML = `<img src="${p.img}" alt="">` + p.html;
+</script>
+<script src="js/site.js?v=2"></script>
+</body>
+</html>

@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact Us — SpaceTheTics</title>
+<meta name="description" content="Visit our Malleshwaram showroom, call +91 9900 655 100 or send us a message. We respond within 2 business hours.">
+<link rel="icon" href="images/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,300;0,400;0,700;0,900;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css?v=2">
+</head>
+<body data-page="contact">
+<header id="site-header"></header>
+<main>
+  <section class="banner"><div class="container"><h1>Contact Us</h1><div class="crumbs"><a href="index.html">Home</a> / Contact Us</div></div></section>
+
+  <div class="talk reveal">
+    <h2>Let's Talk About<br><span>Your Space</span></h2>
+    <p>We would love to hear about your project. Whether you have a detailed brief or simply a general direction, our team is ready to help. Visit our showroom, call us directly or send a message — we respond within 2 business hours.</p>
+    <a class="btn btn-red btn-square" href="https://wa.me/919900655100" target="_blank" rel="noopener">💬 WhatsApp Us Now</a>
+  </div>
+
+  <section style="padding-bottom:40px">
+    <div class="details reveal">
+      <h2>Our <span class="red">Details</span></h2>
+      <div class="det-grid">
+        <div class="det"><b>Phone</b><a href="tel:+919900655100">+91 9900 655 100</a></div>
+        <div class="det"><b>Email</b><a href="mailto:manoj.gilada@spacethetics.co.in">manoj.gilada@spacethetics.co.in</a></div>
+        <div class="det"><b>Website</b><a href="https://spacethetics.co.in">www.spacethetics.co.in</a></div>
+        <div class="det"><b>WhatsApp</b><a href="https://wa.me/919900655100" target="_blank" rel="noopener">+91 9900 655 100 (immediate response during business hours)</a></div>
+        <div class="det"><b>Showroom</b><span>G.R. Arcade, 223, 14th Cross, Sampige Road, Malleshwaram,<br>4th Floor, Bangalore — 560 003</span></div>
+        <div class="det"><b>Hours</b><span>Monday – Saturday: 10:00 AM – 6:30 PM<br>Sunday: By appointment only</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="c-form">
+      <img class="reveal" src="images/contact.jpg" alt="Living room with wall panels and pendant light">
+      <form class="form js-form reveal" novalidate>
+        <div style="display:flex;align-items:center;gap:6px;margin-bottom:20px">
+          <svg width="20" height="20" viewBox="0 0 64 64" fill="none" stroke="#999" stroke-width="3"><path d="M32 2v60M2 32h60M10.8 10.8l42.4 42.4M53.2 10.8 10.8 53.2"/></svg>
+          <span style="color:var(--ink)">Contact Us</span>
+        </div>
+        <div class="f"><label for="c-name">Full Name <span class="req">*</span></label><input id="c-name" name="name" placeholder="Enter Your Name" required></div>
+        <div class="f"><label for="c-phone">Phone Number <span class="req">*</span></label><input id="c-phone" name="phone" type="tel" placeholder="Enter Your Number" required></div>
+        <div class="f"><label for="c-email">Email</label><input id="c-email" name="email" type="email" placeholder="Email Address"></div>
+        <div class="f"><label for="c-co">Company / Organisation (optional)</label><input id="c-co" name="company" placeholder="Enter Your Company / Organisation"></div>
+        <div class="f"><label for="c-prod">Product Interest</label>
+          <select id="c-prod" name="product"><option value="">- Select -</option><option>Furnishing Fabrics</option><option>Wallpaper</option><option>Laminate Wooden Flooring</option><option>Engineered Wooden Flooring</option><option>Carpet Tiles</option><option>Vinyl Flooring</option><option>Sofit Panels</option><option>Wall Panels</option><option>Turnkey Interiors</option></select></div>
+        <div class="f"><label for="c-city">City / Location</label><input id="c-city" name="city" placeholder="Enter Your City / Location"></div>
+        <div class="f"><label for="c-msg">Your Message</label><textarea id="c-msg" name="message" rows="3" placeholder="Describe your project, timeline or any specific requirement"></textarea></div>
+        <button class="btn btn-dark" type="submit">Send Message</button>
+        <div class="form-ok">Thank you! We'll respond within 2 business hours.</div>
+        <p class="form-note">**We typically respond within 2 business hours on working days. Free site visits available for projects in Bangalore — please mention in your message.</p>
+      </form>
+    </div>
+  </section>
+
+  <iframe class="map" title="SpaceTheTics showroom location" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+    src="https://www.google.com/maps?q=Sampige+Road+14th+Cross+Malleshwaram+Bangalore+560003&output=embed"></iframe>
+</main>
+<footer id="site-footer"></footer>
+<script src="js/site.js?v=2"></script>
+<script>
+  // Pre-select product when arriving from a "Get Quote" button
+  const prod = new URLSearchParams(location.search).get("product");
+  if (prod) {
+    const sel = document.getElementById("c-prod");
+    const opt = [...sel.options].find(o => o.text.toLowerCase() === prod.toLowerCase());
+    if (opt) sel.value = opt.value || opt.text;
+  }
+</script>
+</body>
+</html>

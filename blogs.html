@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blogs — SpaceTheTics</title>
+<meta name="description" content="Interior insights and design trends from the SpaceTheTics team.">
+<link rel="icon" href="images/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,300;0,400;0,700;0,900;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css?v=2">
+</head>
+<body data-page="blogs">
+<header id="site-header"></header>
+<main>
+  <section class="banner center-title"><div class="container"><h1>Blogs</h1><div class="crumbs"><a href="index.html">Home</a> / Blogs</div></div></section>
+
+  <section style="padding-bottom:40px">
+    <div class="narrow center reveal">
+      <h2 style="font-size:clamp(28px,3vw,34px);font-weight:600">Interior Insights &amp; <span class="red">Design Trends</span></h2>
+      <p style="color:#555;font-size:14px;max-width:540px;margin:0 auto">Expert guides, product knowledge articles, trend reports and project stories from the SpaceTheTics team. Useful reading for homeowners, architects, designers and developers.</p>
+    </div>
+  </section>
+
+  <section style="padding-top:20px">
+    <div class="blog-layout">
+      <div>
+        <div class="blog-filters" data-filter="#blist">
+          <button class="active" data-f="all">All</button>
+          <button data-f="flooring">Flooring</button>
+          <button data-f="wallpaper">Wallpaper</button>
+          <button data-f="commercial">Commercial</button>
+          <button data-f="hospitality">Hospitality</button>
+          <button data-f="trends">Trends</button>
+          <button data-f="guides">Product Guides</button>
+        </div>
+        <div class="blist" id="blist">
+          <a class="bcard reveal" data-cat="trends guides wallpaper" href="blog.html?post=wall-panels-2025"><img src="images/p-sofit.jpg" alt=""><div class="b"><h3>Wall Panels in 2025 — Fluted, 3D or Natural? The Complete Buyer's Guide</h3><time>April 7, 2026</time></div></a>
+          <a class="bcard reveal" data-cat="flooring commercial" href="blog.html?post=carpet-tiles-office"><img src="images/b-carpet.jpg" alt=""><div class="b"><h3>Carpet Tiles — The Unsung Hero of Corporate Office Design</h3><time>April 7, 2026</time></div></a>
+          <a class="bcard reveal" data-cat="flooring commercial guides" href="blog.html?post=vinyl-flooring-commercial"><img src="images/b-vinyl.jpg" alt=""><div class="b"><h3>Why Vinyl Flooring Is the Smart Specification for Modern Commercial Spaces</h3><time>April 7, 2026</time></div></a>
+          <a class="bcard reveal" data-cat="hospitality wallpaper trends" href="blog.html?post=hotel-fr-interiors"><img src="images/i-hospitality.jpg" alt=""><div class="b"><h3>FR-Certified Interiors: What Every Hotel Project Should Specify</h3><time>April 7, 2026</time></div></a>
+        </div>
+      </div>
+      <aside class="side">
+        <h4>Browse Categories</h4>
+        <ul>
+          <li><a href="#" data-pick="flooring">Flooring</a></li>
+          <li><a href="#" data-pick="wallpaper">Wallpaper</a></li>
+          <li><a href="#" data-pick="commercial">Commercial</a></li>
+          <li><a href="#" data-pick="hospitality">Hospitality</a></li>
+          <li><a href="#" data-pick="trends">Trends</a></li>
+          <li><a href="#" data-pick="guides">Product Guides</a></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+</main>
+<footer id="site-footer"></footer>
+<script src="js/site.js?v=2"></script>
+<script>
+  document.querySelectorAll("[data-pick]").forEach(a => a.addEventListener("click", e => {
+    e.preventDefault();
+    document.querySelector(`.blog-filters button[data-f="${a.dataset.pick}"]`).click();
+    document.querySelector(".blog-filters").scrollIntoView({ behavior: "smooth", block: "center" });
+  }));
+</script>
+</body>
+</html>
