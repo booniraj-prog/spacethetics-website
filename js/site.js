@@ -11,8 +11,12 @@
     ["blogs.html", "Blogs", "blogs"],
     ["contact.html", "Contact Us", "contact"],
   ];
-  // TODO: replace "#" with the real social profile URLs
-  const SOCIAL = { linkedin: "#", facebook: "#", twitter: "#", instagram: "#" };
+  // TODO: add the LinkedIn URL when available
+  const SOCIAL = {
+    linkedin: "#",
+    facebook: "https://www.facebook.com/profile.php?id=61566473002366",
+    instagram: "https://www.instagram.com/_spacethetics_/",
+  };
 
   const ICON = {
     linkedin: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05C20.6 8.65 21 11.2 21 14.5V21h-4v-5.8c0-1.4 0-3.2-1.95-3.2S12.8 13.5 12.8 15.1V21H9z"/></svg>',
