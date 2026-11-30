@@ -92,7 +92,7 @@
             <li><a href="index.html">Home</a></li><li><a href="about.html">About Us</a></li>
             <li><a href="products.html">Products</a></li><li><a href="services.html">Our Services</a></li>
             <li><a href="gallery.html">Gallery</a></li><li><a href="blogs.html">Blogs</a></li>
-            <li><a href="contact.html">Contact Us</a></li></ul></div>
+            <li><a href="faq.html">FAQs</a></li><li><a href="contact.html">Contact Us</a></li></ul></div>
           <div><h4>Our Services</h4><ul class="arrows">
             <li><a href="services.html">Turnkey Commercial Interiors</a></li>
             <li><a href="services.html">Residential Interior Solutions</a></li>

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://booniraj-prog.github.io/spacethetics-website/sitemap.xml
