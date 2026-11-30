@@ -108,7 +108,7 @@
         </div>
         <div class="copy"><div class="container">
           <span>© ${new Date().getFullYear()} <b>SpaceTheTics</b>. All Rights Reserved.</span>
-          <nav><a href="index.html">Home</a><a href="#">Terms &amp; Conditions</a><a href="#">Privacy Policy</a></nav>
+          <nav><a href="index.html">Home</a><a href="#">Terms &amp; Conditions</a><a href="privacy.html">Privacy Policy</a></nav>
         </div></div>
       </div>`;
   }
